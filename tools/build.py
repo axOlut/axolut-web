@@ -16,10 +16,12 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content_main import FAFIO_WEB, SERVICES  # noqa: E402
+from content_main import CONTACT, FAFIO_WEB, ICON, SERVICES  # noqa: E402
 from content_services import DETAILS  # noqa: E402
 from content_pages import P  # noqa: E402
-from content_more import EMAIL, M  # noqa: E402
+from content_more import M  # noqa: E402
+
+EMAIL = CONTACT["email"]
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = os.environ.get("SITE_URL", "https://axolut.github.io/axolut-web").rstrip("/")
@@ -85,7 +87,21 @@ def other_lang(lang):
     return "en" if lang == "fr" else "fr"
 
 
-NAV = [("services", "navServices"), ("fafio", "navWork"), ("approach", "navApproach"), ("about", "navStudio")]
+NAV = [("services", "navServices"), ("fafio", "navWork"), ("approach", "navApproach"), ("about", "navStudio"), ("contact", "navReach")]
+
+
+def ways(lang, cls="", only_links=False):
+    """Boutons E-mail, WhatsApp, Appel : les coordonnées restent dans les liens, jamais affichées."""
+    lbl = {"fr": ("E-mail", "WhatsApp", "Appel"), "en": ("Email", "WhatsApp", "Call")}[lang]
+    aria = {"fr": ("Écrire un e-mail à axOlut", "Écrire à axOlut sur WhatsApp", "Appeler axOlut"),
+            "en": ("Email axOlut", "Message axOlut on WhatsApp", "Call axOlut")}[lang]
+    items = [(f"mailto:{CONTACT['email']}", "mail", lbl[0], aria[0], ""),
+             (f"https://wa.me/{CONTACT['wa']}", "wa", lbl[1], aria[1], ' target="_blank" rel="noopener"'),
+             (f"tel:{CONTACT['tel']}", "phone", lbl[2], aria[2], "")]
+    if only_links:
+        return "".join(f'<a href="{u}" aria-label="{a}"{x}>{t}</a>' for u, _, t, a, x in items)
+    ic = lambda n: f'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[n]}</svg>'
+    return f'<div class="ways {cls}">' + "".join(f'<a class="way" href="{u}" aria-label="{a}"{x}>{ic(n)}<span>{t}</span></a>' for u, n, t, a, x in items) + "</div>"
 
 
 # ---------------------------------------------------------------- gabarit commun
@@ -99,7 +115,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
     org = {
         "@context": "https://schema.org", "@type": "ProfessionalService", "@id": f"{SITE}/#org",
         "name": "axOlut", "url": f"{SITE}/", "logo": f"{SITE}/assets/img/icon-512.png", "image": f"{SITE}/assets/img/og.png",
-        "description": m["desc"], "email": EMAIL,
+        "description": m["desc"], "email": EMAIL, "telephone": CONTACT["tel"],
         "address": {"@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM"},
         "areaServed": ["CM", "Africa", "Europe", "North America"], "knowsLanguage": ["fr", "en"],
     }
@@ -111,7 +127,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
     lang_lbl = "FR / EN" if lang == "fr" else "EN / FR"
     lang_aria = "English version" if lang == "fr" else "Version française"
     foot_links = "".join(f'<a href="{href(cur, route(lang, k))}">{e(h[lbl])}</a>' for k, lbl in NAV)
-    foot_links += f'<a href="{contact}">{e(m["contact_crumb"])}</a><a href="mailto:{EMAIL}">{EMAIL}</a>'
+    foot_links += ways(lang, only_links=True)
     return f"""<!DOCTYPE html>
 <html lang="{lang}" data-theme="dark">
 <head>
@@ -152,7 +168,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
 <a class="brand" href="{home}" aria-label="axOlut, {e(m['home'])}">ax<span class="dot">O</span>lut<sup>®</sup></a>
 <button class="menu" id="menuBtn" aria-label="{e(m['menu'])}" aria-expanded="false" aria-controls="nav">☰</button>
 <nav class="nav" id="nav" aria-label="{'Navigation principale' if lang == 'fr' else 'Main navigation'}">
-{nav}<a href="{contact}" class="nav-cta"{' aria-current="page"' if active == 'contact' else ''}>{e(h['navContact'])}</a>
+{nav}<a href="{contact}" class="nav-cta">{e(h['navContact'])}</a>
 </nav>
 <div class="nav-tools"><a class="tool" href="{href(cur, other)}" hreflang="{o}" lang="{o}" aria-label="{lang_aria}">{lang_lbl}</a><button class="tool" id="themeBtn" type="button">{e(h['themeLight'])}</button></div>
 </header>
@@ -218,7 +234,7 @@ def band(lang, cur):
     m = M[lang]
     return f"""
 <section class="contact band"><div class="wrap contact-grid"><div class="reveal"><div class="mono">{e(m['band_kicker'])}</div><h2>{raw(m['band_title'])}</h2><p class="contact-copy">{e(m['band_copy'])}</p></div>
-<div class="band-actions reveal"><a class="btn ink" href="{href(cur, route(lang, 'contact'))}"><span>{e(m['band_cta'])}</span><span>↗</span></a><a class="btn line" href="mailto:{EMAIL}"><span>{e(m['band_mail'])}</span><span>↗</span></a></div></div></section>"""
+<div class="reveal band-side"><div class="band-actions"><a class="btn ink" href="{href(cur, route(lang, 'contact'))}"><span>{e(m['band_cta'])}</span><span>↗</span></a></div>{ways(lang, "on-blue")}</div></section>"""
 
 
 def crumbs(lang, cur, items):
@@ -281,7 +297,7 @@ def contact_section(lang, cur, tag, crumb_nav=""):
     kicker = crumb_nav or f'<div class="mono">{e(h["contactKicker"])}</div>'
     title = raw(h["contactTitle"]).replace(' style="font-family:Georgia;font-weight:400"', "")
     back = '<a href="#top">' + e(h["backTop"]) + "</a>"
-    return f"""<section class="contact" id="contact"><div class="wrap contact-grid"><div class="reveal">{kicker}<{tag}>{title}</{tag}><p class="contact-copy">{e(h['contactCopy'])}</p><div class="contact-links"><a href="mailto:{EMAIL}">{e(h['emailLink'])}</a>{back}</div><p class="mono" style="margin-top:30px">{'YAOUNDÉ, CAMEROUN' if lang == 'fr' else 'YAOUNDÉ, CAMEROON'} · FR / EN</p></div>
+    return f"""<section class="contact" id="contact"><div class="wrap contact-grid"><div class="reveal">{kicker}<{tag}>{title}</{tag}><p class="contact-copy">{e(h['contactCopy'])}</p>{ways(lang, "on-blue")}<div class="contact-links">{back}</div><p class="mono" style="margin-top:30px">{'YAOUNDÉ, CAMEROUN' if lang == 'fr' else 'YAOUNDÉ, CAMEROON'} · FR / EN</p></div>
 <form class="contact-form reveal" id="leadForm" data-mail="{EMAIL}"><div class="field"><label for="name">{e(h['formName'])}</label><input id="name" name="name" required autocomplete="name" placeholder="{e(m['form_ph_name'])}"></div><div class="form-row"><div class="field"><label for="type">{e(h['formType'])}</label><select id="type" name="type">{types}</select></div><div class="field"><label for="when">{e(h['formWhen'])}</label><select id="when" name="when">{whens}</select></div></div><div class="field"><label for="idea">{e(h['formIdea'])}</label><textarea id="idea" name="idea" required placeholder="{e(m['form_ph_idea'])}"></textarea></div><button type="submit"><span>{e(h['formSubmit'])}</span><span>↗</span></button><p style="font-size:9px;color:#64758d;line-height:1.6;margin:13px 0 0">{e(h['formNote'])}</p></form></div></section>"""
 
 

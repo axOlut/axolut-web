@@ -91,7 +91,8 @@
   "rights": "Tous droits réservés.",
   "footerMade": "Conçu avec intention à Yaoundé, Cameroun.",
   "themeLight": "☼ Clair",
-  "themeDark": "◐ Sombre"
+  "themeDark": "◐ Sombre",
+  "navReach": "Contactez-nous"
  },
  "en": {
   "topline": "Independent digital studio · Yaoundé, Cameroon",
@@ -185,6 +186,7 @@
   "rights": "All rights reserved.",
   "footerMade": "Made with intention in Yaoundé, Cameroon.",
   "themeLight": "☼ Light",
-  "themeDark": "◐ Dark"
+  "themeDark": "◐ Dark",
+  "navReach": "Contact us"
  }
 }
