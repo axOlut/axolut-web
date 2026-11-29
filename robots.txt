@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://axolut.github.io/axolut-web/sitemap.xml
+Sitemap: https://axolut.net/sitemap.xml

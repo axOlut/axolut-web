@@ -10,7 +10,7 @@ CONTACT = {
     "city": "Yaoundé",
     "country": "CM",
 }
-FAFIO_WEB = "https://axolut.github.io/fafio-web/"
+FAFIO_WEB = "https://fafio.axolut.net/"
 
 # ---------------------------------------------------------------- icônes (traits, 24×24)
 ICON = {

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Génère les pages statiques du site axOlut (français à la racine, anglais dans /en/).
 
-    python3 tools/build.py                 # adresse par défaut (GitHub Pages)
-    SITE_URL=https://axolut.com python3 tools/build.py
+    python3 tools/build.py                 # adresse par défaut (axolut.net)
+    SITE_URL=https://exemple.com python3 tools/build.py
 
 Accueil : textes de content_home.json (repris de la maquette « immersif »).
 Pages intérieures : content_more.py, content_services.py et content_pages.py.
@@ -24,7 +24,7 @@ from content_more import M  # noqa: E402
 EMAIL = CONTACT["email"]
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = os.environ.get("SITE_URL", "https://axolut.github.io/axolut-web").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://axolut.net").rstrip("/")
 H = json.loads((Path(__file__).resolve().parent / "content_home.json").read_text(encoding="utf-8"))
 PAGES = []  # (fr_path, en_path) pour le plan du site
 
