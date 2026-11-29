@@ -126,3 +126,14 @@ a.service:hover .arrow{color:var(--accent)}
 .band-side .ways .way{background:transparent;color:#07172d;border-color:rgba(7,23,45,.35)}.band-side .ways .way:hover{background:transparent;color:#07172d;border-color:#07172d}
 .contact .contact-links{margin-top:22px}
 @media(max-width:650px){.band-side{align-items:flex-start}.band-side .ways{justify-content:flex-start}.way{padding:12px 14px}}
+
+/* Menu ☰ dès les tablettes : avec l'onglet Accueil, la barre complète ne tient qu'au-delà de 1080 px */
+@media(max-width:1080px){
+.menu{display:block}
+.nav{display:none;position:absolute;top:calc(100% - 1px);left:50%;transform:translateX(-50%);width:100vw;background:var(--bg);padding:22px max(22px,calc((100vw - var(--max)) / 2));border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
+.nav-open .nav{display:flex}
+.nav-tools{margin-left:auto;margin-right:12px}
+}
+@media(max-width:1080px){.nav{padding-left:32px;padding-right:32px}}
+@media(max-width:900px){.nav{padding-left:21px;padding-right:21px}}
+@media(max-width:650px){.nav{padding-left:18px;padding-right:18px}}

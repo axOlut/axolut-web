@@ -121,6 +121,8 @@ def page(lang, key, title, desc, body, lds=(), active=None):
     }
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (org, *lds))
     nav = "".join(f'<a href="{href(cur, route(lang, k))}"{" aria-current=\"page\"" if active == k else ""}>{e(h[lbl])}</a>' for k, lbl in NAV)
+    if key != "home":  # onglet Accueil sur toutes les pages intérieures
+        nav = f'<a href="{href(cur, route(lang, "home"))}">{e(m["home"])}</a>' + nav
     contact = href(cur, route(lang, "contact"))
     home = href(cur, route(lang, "home"))
     o = other_lang(lang)
