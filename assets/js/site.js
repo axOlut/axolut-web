@@ -9,7 +9,7 @@
     en: { light: "☼ Light", dark: "◐ Dark", toLight: "Switch to light theme", toDark: "Switch to dark theme" },
   }[lang];
 
-  // Thème : sombre par défaut, le choix du visiteur est retenu d'une page à l'autre
+  // Thème : celui de l'appareil par défaut ; le choix fait avec le bouton est retenu d'une page à l'autre
   const themeBtn = $("#themeBtn");
   const meta = $('meta[name="theme-color"]');
   const paint = () => {
@@ -26,6 +26,15 @@
     paint();
   });
   paint();
+
+  // Tant que le visiteur n'a rien choisi, le site suit le thème de son appareil, même s'il change en cours de visite
+  const mq = matchMedia("(prefers-color-scheme: light)");
+  const follow = () => {
+    let saved = null;
+    try { saved = localStorage.getItem("axolut-theme"); } catch (e) { /* stockage indisponible */ }
+    if (saved !== "light" && saved !== "dark") { root.dataset.theme = mq.matches ? "light" : "dark"; paint(); }
+  };
+  mq.addEventListener ? mq.addEventListener("change", follow) : mq.addListener(follow);
 
   // Menu mobile
   const header = $("header");

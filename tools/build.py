@@ -133,7 +133,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){{var r=document.documentElement,t;try{{t=localStorage.getItem('axolut-theme')}}catch(e){{}}r.dataset.theme=t==='light'?'light':'dark';r.classList.add('js')}})()</script>
+<script>(function(){{var r=document.documentElement,t;try{{t=localStorage.getItem('axolut-theme')}}catch(e){{}}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';r.dataset.theme=t;r.classList.add('js')}})()</script>
 <meta name="theme-color" content="#101722">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -414,7 +414,7 @@ def not_found():
     root = "/" + (base[1] + "/" if len(base) > 1 and base[1] else "")
     return f"""<!DOCTYPE html>
 <html lang="fr" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){{var r=document.documentElement,t;try{{t=localStorage.getItem('axolut-theme')}}catch(e){{}}r.dataset.theme=t==='light'?'light':'dark'}})()</script>
+<script>(function(){{var r=document.documentElement,t;try{{t=localStorage.getItem('axolut-theme')}}catch(e){{}}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';r.dataset.theme=t}})()</script>
 <title>{e(m['nf_title'])}</title><meta name="robots" content="noindex">
 <link rel="icon" href="{root}assets/img/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
