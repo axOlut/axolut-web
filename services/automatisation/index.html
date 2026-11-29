@@ -1,21 +1,20 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var r=document.documentElement,t;try{t=localStorage.getItem('axolut-theme')}catch(e){}r.dataset.theme=t==='light'?'light':'dark';r.classList.add('js')})()</script>
+<meta name="theme-color" content="#101722">
 <title>Automatisation des tâches et des processus | axOlut</title>
-<meta name="description" content="Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.">
+<meta name="description" content="Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.">
 <link rel="canonical" href="https://axolut.github.io/axolut-web/services/automatisation/">
 <link rel="alternate" hreflang="fr" href="https://axolut.github.io/axolut-web/services/automatisation/">
 <link rel="alternate" hreflang="en" href="https://axolut.github.io/axolut-web/en/services/automation/">
 <link rel="alternate" hreflang="x-default" href="https://axolut.github.io/axolut-web/services/automatisation/">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F5F8FD" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#040A1C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="axOlut">
 <meta property="og:title" content="Automatisation des tâches et des processus | axOlut">
-<meta property="og:description" content="Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.">
+<meta property="og:description" content="Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.">
 <meta property="og:url" content="https://axolut.github.io/axolut-web/services/automatisation/">
 <meta property="og:image" content="https://axolut.github.io/axolut-web/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -26,93 +25,34 @@
 <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
-<link rel="preload" href="../../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=dd46b218">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://axolut.github.io/axolut-web/#org", "name": "axOlut", "url": "https://axolut.github.io/axolut-web/", "logo": "https://axolut.github.io/axolut-web/assets/img/icon-512.png", "image": "https://axolut.github.io/axolut-web/assets/img/og.png", "description": "axOlut conçoit et développe des sites web, des applications mobiles, des logiciels sur mesure et des solutions d'IA pour les entreprises, au Cameroun et à l'international.", "email": "infosaxolut@gmail.com", "telephone": "+237658809331", "address": {"@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM"}, "areaServed": ["CM", "Africa", "Europe", "North America"], "knowsLanguage": ["fr", "en"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "19:00"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css?v=15759abe">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://axolut.github.io/axolut-web/#org", "name": "axOlut", "url": "https://axolut.github.io/axolut-web/", "logo": "https://axolut.github.io/axolut-web/assets/img/icon-512.png", "image": "https://axolut.github.io/axolut-web/assets/img/og.png", "description": "axOlut — Studio numérique indépendant. Nous concevons des expériences web, applications et solutions digitales utiles et durables.", "email": "contact@axolut.com", "address": {"@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM"}, "areaServed": ["CM", "Africa", "Europe", "North America"], "knowsLanguage": ["fr", "en"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Automatisation des processus", "description": "Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.", "provider": {"@id": "https://axolut.github.io/axolut-web/#org"}, "areaServed": ["CM", "Africa", "Europe", "North America"], "url": "https://axolut.github.io/axolut-web/services/automatisation/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://axolut.github.io/axolut-web/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://axolut.github.io/axolut-web/services/"}, {"@type": "ListItem", "position": 3, "name": "Automatisation", "item": "https://axolut.github.io/axolut-web/services/automatisation/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://axolut.github.io/axolut-web/"}, {"@type": "ListItem", "position": 2, "name": "Expertises", "item": "https://axolut.github.io/axolut-web/services/"}, {"@type": "ListItem", "position": 3, "name": "Automatisation", "item": "https://axolut.github.io/axolut-web/services/automatisation/"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="logo" href="../../" aria-label="axOlut">ax<span class="o" aria-hidden="true"></span>lut</a>
-    <nav class="nav" id="menu" aria-label="Principale">
-      <a href="../../services/" aria-current="page">Services</a><a href="../../realisations/fafio/">Réalisations</a><a href="../../a-propos/">À propos</a><a href="../../#contact">Contact</a>
-      <div class="nav-extra"><a class="btn primary" href="../../#contact">Parler de votre projet</a><a class="lang" href="../../en/services/automation/" hreflang="en" lang="en">English</a></div>
-    </nav>
-    <a class="lang" href="../../en/services/automation/" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></a>
-    <a class="btn primary" href="../../#contact">Parler de votre projet</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span></span><span></span></button>
-  </div>
+<div class="wrap topbar mono"><span>Studio numérique indépendant · Yaoundé, Cameroun</span><span class="right"><span class="status">●</span> Disponible pour de nouveaux projets &nbsp; / &nbsp; 2026</span></div>
+<header class="wrap" id="top">
+<a class="brand" href="../../" aria-label="axOlut, Accueil">ax<span class="dot">O</span>lut<sup>®</sup></a>
+<button class="menu" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale">
+<a href="../../services/" aria-current="page">Expertises</a><a href="../../realisations/fafio/">Réalisation</a><a href="../../approche/">Approche</a><a href="../../a-propos/">Le studio</a><a href="../../contact/" class="nav-cta">Parlons de votre projet ↗</a>
+</nav>
+<div class="nav-tools"><a class="tool" href="../../en/services/automation/" hreflang="en" lang="en" aria-label="English version">FR / EN</a><button class="tool" id="themeBtn" type="button">☼ Clair</button></div>
 </header>
 <main id="main">
-
-<section class="page-hero dark">
-  <canvas class="sky" data-sky="mini" aria-hidden="true"></canvas>
-  <div class="veil" aria-hidden="true"></div>
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="../../">Accueil</a></li><li><a href="../../services/">Services</a></li><li aria-current="page">Automatisation</li></ol></nav>
-    <h1>Automatisation des processus</h1>
-    <p class="lead">Les tâches répétitives tournent seules, sans erreur, pendant que votre équipe se consacre à ce qui compte.</p>
-    <div class="hero-actions"><a class="btn primary" href="../../#contact">Parler de votre projet</a><a class="btn ghost" href="https://wa.me/237621659927" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.8l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.3 0a9.3 9.3 0 0 1-4.9-4.9c-.4-.9-.3-1.7 0-2.3Z"/></svg>WhatsApp</a></div>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap split">
-    <div><h2>Pourquoi c’est important</h2><p class="prose">Copier des données d’un fichier à l’autre, relancer un client, envoyer le même rapport chaque lundi : ces gestes coûtent des heures. Nous les identifions avec vous et les confions à des processus automatiques fiables, avec des alertes quand quelque chose demande votre attention.</p></div>
-    <aside class="for"><h2 class="h-small">Idéal pour</h2><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Équipes administratives débordées</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Commerces avec beaucoup de commandes</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Toute activité qui répète les mêmes gestes</span></li></ul></aside>
-  </div>
-</section>
-<section class="section tight">
-  <div class="wrap">
-    <div class="section-head"><h2>Ce que nous livrons</h2></div>
-    <ul class="deliver"><li><h3>Relances et notifications</h3><p>Par e-mail, SMS, WhatsApp ou Telegram, au bon moment.</p></li><li><h3>Rapports automatiques</h3><p>Vos indicateurs compilés et envoyés sans intervention.</p></li><li><h3>Synchronisation de données</h3><p>Vos outils qui se parlent : formulaires, tableurs, logiciels, paiements.</p></li><li><h3>Robots et tâches planifiées</h3><p>Des programmes qui surveillent, collectent et agissent à heure fixe.</p></li></ul>
-  </div>
-</section>
-<section class="section tight">
-  <div class="wrap">
-    <div class="section-head"><h2>De l’idée au produit en ligne</h2><p class="lead">Cinq étapes claires, et une version à tester à chacune d’elles.</p></div>
-    <ol class="steps"><li class="step"><h3>Échange</h3><p>On écoute votre besoin, vos clients et vos contraintes, puis on fixe ensemble l’objectif.</p></li><li class="step"><h3>Conception</h3><p>Parcours, maquettes et prototype cliquable : vous voyez le produit avant qu’il soit codé.</p></li><li class="step"><h3>Développement</h3><p>Un code propre, rapide et sécurisé, avec des versions de test à chaque étape.</p></li><li class="step"><h3>Mise en ligne</h3><p>Tests, publication, nom de domaine, référencement et prise en main par votre équipe.</p></li><li class="step"><h3>Suivi</h3><p>Corrections, améliorations et nouvelles fonctions, au rythme de votre activité.</p></li></ol>
-  </div>
-</section>
-<section class="section tight">
-  <div class="wrap">
-    <div class="section-head"><h2>Services liés</h2></div>
-    <ul class="services three">
-      <li class="svc"><a href="../../services/intelligence-artificielle/" data-tilt><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7Z"/><path d="M19 15.5c.2 1.6.9 2.3 2.5 2.5-1.6.2-2.3.9-2.5 2.5-.2-1.6-.9-2.3-2.5-2.5 1.6-.2 2.3-.9 2.5-2.5Z"/></svg></span><h3>Intelligence artificielle</h3><p>Assistants, génération de documents et analyse de données, intégrés directement à vos outils.</p><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li class="svc"><a href="../../services/qr-codes/" data-tilt><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="6" height="6" rx="1.2"/><rect x="14.5" y="3.5" width="6" height="6" rx="1.2"/><rect x="3.5" y="14.5" width="6" height="6" rx="1.2"/><path d="M14.5 14.5h2v2h-2zM18.5 18.5h2v2h-2zM18.5 14.5h2M14.5 19.5v1"/></svg></span><h3>QR codes intelligents</h3><p>QR codes modifiables après impression, à vos couleurs, avec le suivi des scans.</p><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li class="svc"><a href="../../services/documents-professionnels/" data-tilt><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.5h7l5 5v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2Z"/><path d="M14 2.5v5h5M8.5 13h7M8.5 16.5h5"/></svg></span><h3>Documents professionnels</h3><p>Devis, factures et rapports générés automatiquement, avec une mise en page à votre image.</p><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-    </ul>
-  </div>
-</section>
-<section class="section cta-sec"><div class="wrap">
-  <div class="cta-band dark">
-    <div><h2>Un projet en tête ?</h2><p class="lead">Parlez-nous de votre idée : vous recevez une première réponse rapidement, et un devis clair avant tout engagement.</p></div>
-    <div class="cta-actions">
-      <a class="btn primary" href="../../#contact">Parler de votre projet</a>
-      <a class="btn ghost" href="https://wa.me/237621659927" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.8l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.3 0a9.3 9.3 0 0 1-4.9-4.9c-.4-.9-.3-1.7 0-2.3Z"/></svg>WhatsApp</a>
-    </div>
-  </div>
-</div></section>
+<section class="page-hero"><div class="illus" data-s="automatisation" aria-hidden="true"></div><div class="wrap hero-inner"><nav aria-label="Fil d’Ariane"><ol class="crumbs mono"><li><a href="../../">Accueil</a></li><li><a href="../../services/">Expertises</a></li><li aria-current="page">Automatisation</li></ol></nav><h1>Automatisation des processus</h1><p class="hero-copy">Les tâches répétitives tournent seules, sans erreur, pendant que votre équipe se consacre à ce qui compte.</p><div class="hero-actions"><a class="btn" href="../../contact/"><span>Construisons quelque chose</span><span>↗</span></a><a class="btn secondary" href="../../services/"><span>Toutes les expertises</span><span>↗</span></a></div></div></section>
+<section class="about"><div class="wrap text-grid"><div class="reveal"><div class="kicker mono">Pourquoi c’est important</div><h2>Automatisation</h2></div><div class="reveal"><div class="prose"><p>Copier des données d’un fichier à l’autre, relancer un client, envoyer le même rapport chaque lundi : ces gestes coûtent des heures. Nous les identifions avec vous et les confions à des processus automatiques fiables, avec des alertes quand quelque chose demande votre attention.</p><h3>Pour qui</h3></div><ul class="ticks"><li>Équipes administratives débordées</li><li>Commerces avec beaucoup de commandes</li><li>Toute activité qui répète les mêmes gestes</li></ul></div></div></section>
+<section class="process"><div class="wrap"><div class="section-head reveal"><div><div class="kicker mono">Automatisation</div><h2>Ce que nous livrons</h2></div><p>Automatisation des tâches répétitives : relances, rapports, synchronisation de données et notifications, pour faire gagner du temps à vos équipes.</p></div><div class="process-list"><div class="step reveal"><div class="num mono">01 / 04</div><h3>Relances et notifications</h3><div class="body"><p>Par e-mail, SMS, WhatsApp ou Telegram, au bon moment.</p></div></div><div class="step reveal"><div class="num mono">02 / 04</div><h3>Rapports automatiques</h3><div class="body"><p>Vos indicateurs compilés et envoyés sans intervention.</p></div></div><div class="step reveal"><div class="num mono">03 / 04</div><h3>Synchronisation de données</h3><div class="body"><p>Vos outils qui se parlent : formulaires, tableurs, logiciels, paiements.</p></div></div><div class="step reveal"><div class="num mono">04 / 04</div><h3>Robots et tâches planifiées</h3><div class="body"><p>Des programmes qui surveillent, collectent et agissent à heure fixe.</p></div></div></div></div></section>
+<section class="services plain"><div class="wrap"><div class="section-head reveal"><div><div class="kicker mono">Expertises liées</div><h2>Du premier clic<br>à l’idée qui scale.</h2></div><p>La technologie n’est pas une fin en soi. C’est un levier pour mieux travailler, mieux servir et aller plus loin. Nous choisissons les bons outils pour résoudre les vrais problèmes.</p></div><div class="service-grid"><a class="service reveal" data-s="intelligence-artificielle" href="../../services/intelligence-artificielle/"><div class="num mono">05 — INTELLIGENCE</div><div class="glyph" aria-hidden="true">✳</div><h3>Intelligence artificielle</h3><p>Des assistants et systèmes intelligents intégrés à vos outils.</p><span class="arrow" aria-hidden="true">↗</span></a><a class="service reveal" data-s="qr-codes" href="../../services/qr-codes/"><div class="num mono">06 — CONNECT</div><div class="glyph" aria-hidden="true">⌗</div><h3>QR codes intelligents</h3><p>Des points de contact physiques reliés à vos expériences digitales.</p><span class="arrow" aria-hidden="true">↗</span></a><a class="service reveal" data-s="documents-professionnels" href="../../services/documents-professionnels/"><div class="num mono">07 — DOCUMENTS</div><div class="glyph" aria-hidden="true">▤</div><h3>Documents professionnels</h3><p>Des documents générés avec précision, cohérence et élégance.</p><span class="arrow" aria-hidden="true">↗</span></a><a class="service reveal" data-s="cybersecurite" href="../../services/cybersecurite/"><div class="num mono">08 — SECURITY</div><div class="glyph" aria-hidden="true">◇</div><h3>Cybersécurité</h3><p>Des pratiques solides pour protéger vos outils et vos données.</p><span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+<section class="contact band"><div class="wrap contact-grid"><div class="reveal"><div class="mono">Et maintenant ?</div><h2>Parlons<br>de votre prochain <em>projet.</em></h2><p class="contact-copy">Une idée encore floue ou un cahier des charges déjà prêt ? On peut commencer par une conversation.</p></div>
+<div class="band-actions reveal"><a class="btn ink" href="../../contact/"><span>Parlons de votre projet</span><span>↗</span></a><a class="btn line" href="mailto:contact@axolut.com"><span>Écrire un e-mail</span><span>↗</span></a></div></div></section>
 </main>
-<footer class="dark foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div><a class="logo" href="../../" aria-label="axOlut">ax<span class="o" aria-hidden="true"></span>lut</a><p>Studio de création numérique. Sites web, applications mobiles et logiciels sur mesure, conçus à Yaoundé pour des entreprises du monde entier.</p></div>
-      <div><h2>Navigation</h2><ul><li><a href="../../services/">Services</a></li><li><a href="../../realisations/fafio/">Réalisations</a></li><li><a href="../../a-propos/">À propos</a></li><li><a href="../../#contact">Contact</a></li></ul></div>
-      <div><h2>Services</h2><ul><li><a href="../../services/sites-web/">Sites web professionnels</a></li><li><a href="../../services/applications-mobiles/">Applications mobiles</a></li><li><a href="../../services/logiciels-sur-mesure/">Logiciels sur mesure</a></li><li><a href="../../services/automatisation/">Automatisation</a></li><li><a href="../../services/intelligence-artificielle/">Intelligence artificielle</a></li><li><a href="../../services/qr-codes/">QR codes intelligents</a></li></ul></div>
-      <div><h2>Contact</h2><ul>
-        <li><a href="https://wa.me/237621659927" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="tel:+237658809331">Appel</a></li>
-        <li><a href="mailto:infosaxolut@gmail.com">infosaxolut@gmail.com</a></li>
-        <li><a href="../../#contact">Yaoundé, Cameroun</a></li>
-      </ul></div>
-    </div>
-    <div class="foot-base"><span>© <span data-year>2026</span> axOlut. Tous droits réservés.</span><span>Conçu et développé par axOlut à Yaoundé.</span></div>
-  </div>
-</footer>
-<script src="../../assets/js/site.js?v=77386b19" defer></script><script src="../../assets/js/planet.js?v=05415cf0" defer></script>
+<footer><div class="wrap"><div class="footer-top"><a class="brand" href="../../">ax<span class="dot">O</span>lut<sup>®</sup></a><p class="footer-note">Des idées claires. Des produits utiles. Une technologie qui fait avancer.</p><a class="mono" href="#top">Retour en haut ↑</a></div><nav class="footer-nav" aria-label="Plan du site"><a href="../../services/">Expertises</a><a href="../../realisations/fafio/">Réalisation</a><a href="../../approche/">Approche</a><a href="../../a-propos/">Le studio</a><a href="../../contact/">Contact</a><a href="mailto:contact@axolut.com">contact@axolut.com</a></nav><div class="footer-bottom mono"><span>© 2026 axOlut. Tous droits réservés.</span><span>Conçu avec intention à Yaoundé, Cameroun.</span></div></div></footer>
+<script src="../../assets/js/site.js?v=40177f73" defer></script>
 </body>
 </html>

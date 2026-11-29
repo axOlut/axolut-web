@@ -1,21 +1,20 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var r=document.documentElement,t;try{t=localStorage.getItem('axolut-theme')}catch(e){}r.dataset.theme=t==='light'?'light':'dark';r.classList.add('js')})()</script>
+<meta name="theme-color" content="#101722">
 <title>FAFIO, application de création de CV, rapports et mémoires | Réalisation axOlut</title>
-<meta name="description" content="Étude de cas FAFIO : une application Android et web conçue par axOlut qui génère CV, rapports de stage, mémoires et exposés en PDF, Word et PowerPoint.">
+<meta name="description" content="Étude de cas FAFIO : une application Android et web conçue par axOlut qui génère CV, rapports de stage, mémoires et exposés en PDF, Word et PowerPoint.">
 <link rel="canonical" href="https://axolut.github.io/axolut-web/realisations/fafio/">
 <link rel="alternate" hreflang="fr" href="https://axolut.github.io/axolut-web/realisations/fafio/">
 <link rel="alternate" hreflang="en" href="https://axolut.github.io/axolut-web/en/work/fafio/">
 <link rel="alternate" hreflang="x-default" href="https://axolut.github.io/axolut-web/realisations/fafio/">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F5F8FD" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#040A1C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="axOlut">
 <meta property="og:title" content="FAFIO, application de création de CV, rapports et mémoires | Réalisation axOlut">
-<meta property="og:description" content="Étude de cas FAFIO : une application Android et web conçue par axOlut qui génère CV, rapports de stage, mémoires et exposés en PDF, Word et PowerPoint.">
+<meta property="og:description" content="Étude de cas FAFIO : une application Android et web conçue par axOlut qui génère CV, rapports de stage, mémoires et exposés en PDF, Word et PowerPoint.">
 <meta property="og:url" content="https://axolut.github.io/axolut-web/realisations/fafio/">
 <meta property="og:image" content="https://axolut.github.io/axolut-web/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -26,98 +25,37 @@
 <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
-<link rel="preload" href="../../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/site.css?v=dd46b218">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://axolut.github.io/axolut-web/#org", "name": "axOlut", "url": "https://axolut.github.io/axolut-web/", "logo": "https://axolut.github.io/axolut-web/assets/img/icon-512.png", "image": "https://axolut.github.io/axolut-web/assets/img/og.png", "description": "axOlut conçoit et développe des sites web, des applications mobiles, des logiciels sur mesure et des solutions d'IA pour les entreprises, au Cameroun et à l'international.", "email": "infosaxolut@gmail.com", "telephone": "+237658809331", "address": {"@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM"}, "areaServed": ["CM", "Africa", "Europe", "North America"], "knowsLanguage": ["fr", "en"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "19:00"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FAFIO", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Web", "url": "https://axolut.github.io/fafio-web/", "description": "Une application Android et web qui transforme quelques champs remplis en documents prêts à imprimer : CV, rapports, mémoires, lettres et exposés.", "inLanguage": ["fr", "en", "ar"], "creator": {"@id": "https://axolut.github.io/axolut-web/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "XAF"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://axolut.github.io/axolut-web/"}, {"@type": "ListItem", "position": 2, "name": "FAFIO", "item": "https://axolut.github.io/axolut-web/realisations/fafio/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css?v=15759abe">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://axolut.github.io/axolut-web/#org", "name": "axOlut", "url": "https://axolut.github.io/axolut-web/", "logo": "https://axolut.github.io/axolut-web/assets/img/icon-512.png", "image": "https://axolut.github.io/axolut-web/assets/img/og.png", "description": "axOlut — Studio numérique indépendant. Nous concevons des expériences web, applications et solutions digitales utiles et durables.", "email": "contact@axolut.com", "address": {"@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM"}, "areaServed": ["CM", "Africa", "Europe", "North America"], "knowsLanguage": ["fr", "en"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FAFIO", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Web", "url": "https://axolut.github.io/fafio-web/", "description": "Une application Android et web qui transforme quelques champs remplis en documents prêts à imprimer : CV, rapports, mémoires, lettres et exposés.", "inLanguage": ["fr", "en", "ar"], "creator": {"@id": "https://axolut.github.io/axolut-web/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://axolut.github.io/axolut-web/"}, {"@type": "ListItem", "position": 2, "name": "Réalisation", "item": "https://axolut.github.io/axolut-web/realisations/fafio/"}, {"@type": "ListItem", "position": 3, "name": "FAFIO", "item": "https://axolut.github.io/axolut-web/realisations/fafio/"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="logo" href="../../" aria-label="axOlut">ax<span class="o" aria-hidden="true"></span>lut</a>
-    <nav class="nav" id="menu" aria-label="Principale">
-      <a href="../../services/">Services</a><a href="../../realisations/fafio/" aria-current="page">Réalisations</a><a href="../../a-propos/">À propos</a><a href="../../#contact">Contact</a>
-      <div class="nav-extra"><a class="btn primary" href="../../#contact">Parler de votre projet</a><a class="lang" href="../../en/work/fafio/" hreflang="en" lang="en">English</a></div>
-    </nav>
-    <a class="lang" href="../../en/work/fafio/" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="sr">English</span></a>
-    <a class="btn primary" href="../../#contact">Parler de votre projet</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span></span><span></span></button>
-  </div>
+<div class="wrap topbar mono"><span>Studio numérique indépendant · Yaoundé, Cameroun</span><span class="right"><span class="status">●</span> Disponible pour de nouveaux projets &nbsp; / &nbsp; 2026</span></div>
+<header class="wrap" id="top">
+<a class="brand" href="../../" aria-label="axOlut, Accueil">ax<span class="dot">O</span>lut<sup>®</sup></a>
+<button class="menu" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale">
+<a href="../../services/">Expertises</a><a href="../../realisations/fafio/" aria-current="page">Réalisation</a><a href="../../approche/">Approche</a><a href="../../a-propos/">Le studio</a><a href="../../contact/" class="nav-cta">Parlons de votre projet ↗</a>
+</nav>
+<div class="nav-tools"><a class="tool" href="../../en/work/fafio/" hreflang="en" lang="en" aria-label="English version">FR / EN</a><button class="tool" id="themeBtn" type="button">☼ Clair</button></div>
 </header>
 <main id="main">
-
-<section class="page-hero dark">
-  <canvas class="sky" data-sky="mini" aria-hidden="true"></canvas>
-  <div class="veil" aria-hidden="true"></div>
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="../../">Accueil</a></li><li aria-current="page">Réalisations</li><li aria-current="page">FAFIO</li></ol></nav>
-    <h1>FAFIO, l’atelier de documents dans la poche</h1>
-    <p class="lead">Une application Android et web qui transforme quelques champs remplis en documents prêts à imprimer : CV, rapports, mémoires, lettres et exposés.</p>
-    <div class="hero-actions"><a class="btn primary" href="https://axolut.github.io/fafio-web/" target="_blank" rel="noopener">Essayer FAFIO</a><a class="btn ghost" href="../../#contact">Un projet similaire ?</a></div>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap">
-    <dl class="facts light"><div><dt>18</dt><dd>types de documents, du CV au mémoire</dd></div><div><dt>4</dt><dd>formats : PDF, Word, PowerPoint, image</dd></div><div><dt>3</dt><dd>langues, dont l’arabe de droite à gauche</dd></div><div><dt>100 %</dt><dd>conçu et développé par axOlut</dd></div></dl>
-    <div class="split" style="margin-top:72px">
-      <div><h2>Le point de départ</h2><p class="prose">Au Cameroun, beaucoup d’étudiants paient un cybercafé pour mettre en forme un rapport de stage ou un mémoire, et perdent des heures sur des pages de garde, des sommaires ou des formules qui se décalent. Les outils existants sont pensés pour d’autres normes et d’autres usages.</p></div>
-      <div><h2>Notre réponse</h2><p class="prose">Une application où l’on remplit simplement des champs guidés. FAFIO s’occupe de tout le reste : page de garde aux normes camerounaises, titres numérotés, sommaire, équations, tableaux, graphiques, thèmes et polices. Le résultat s’exporte en PDF, en Word modifiable ou en PowerPoint.</p></div>
-    </div>
-  </div>
-</section>
-<section><div class="section tight">
-  <div class="wrap">
-    <div class="section-head"><h2>Une interface pensée pour le téléphone</h2><p class="lead">Des écrans simples, des réglages à portée de pouce et un aperçu fidèle du document avant l’export.</p></div>
-    <div class="shots"><figure class="shot"><div class="phone static"><img src="../../assets/img/fafio-welcome.webp" alt="Accueil" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption>Accueil</figcaption></figure><figure class="shot"><div class="phone static"><img src="../../assets/img/fafio-categories.webp" alt="Choix du document" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption>Choix du document</figcaption></figure><figure class="shot"><div class="phone static"><img src="../../assets/img/fafio-form.webp" alt="Saisie guidée" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption>Saisie guidée</figcaption></figure><figure class="shot"><div class="phone static"><img src="../../assets/img/fafio-preview.webp" alt="Aperçu et export" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption>Aperçu et export</figcaption></figure></div>
-  </div>
-</div></section>
-<section class="section">
-  <div class="wrap">
-    <div class="section-head"><h2>Ce que nous avons construit</h2></div>
-    <ul class="deliver"><li><h3>Un moteur de documents maison</h3><p>Les fichiers Word, PowerPoint et PDF sont générés directement sur le téléphone, sans serveur, avec le même rendu sur Android et sur le web.</p></li><li><h3>Formules et graphiques</h3><p>Équations LaTeX rendues en vraies équations Word, graphiques générés à partir de données saisies.</p></li><li><h3>Thèmes, couleurs et taille du texte</h3><p>Des modèles illustrés, une palette de couleurs et un réglage de taille qui s’appliquent à tout le document.</p></li><li><h3>Quatre modèles de CV</h3><p>Bandeau, classique centré, barres latérales foncée et claire, avec photo facultative.</p></li><li><h3>Assistant de rédaction IA</h3><p>Une aide à l’écriture intégrée aux champs, avec des coûts d’utilisation maîtrisés.</p></li><li><h3>Installable partout</h3><p>Application Android native et version web installable sur iPhone, Android, Windows et Mac.</p></li></ul>
-  </div>
-</section>
-<section class="section tight">
-  <div class="wrap">
-    <div class="section-head"><h2>Des documents qui donnent envie d’être lus</h2><p class="lead">Quatre modèles de CV générés par FAFIO, présentés ici avec un profil fictif.</p></div>
-    <div class="cv-grid"><figure><img src="../../assets/img/fafio-cv-band.webp" alt="CV FAFIO, modèle bandeau" width="900" height="1273" loading="lazy" decoding="async"><figcaption>Bandeau</figcaption></figure><figure><img src="../../assets/img/fafio-cv-center.webp" alt="CV FAFIO, modèle classique centré" width="900" height="1273" loading="lazy" decoding="async"><figcaption>Classique centré</figcaption></figure><figure><img src="../../assets/img/fafio-cv-dark.webp" alt="CV FAFIO, modèle barre latérale foncée" width="900" height="1273" loading="lazy" decoding="async"><figcaption>Barre latérale foncée</figcaption></figure><figure><img src="../../assets/img/fafio-cv-light.webp" alt="CV FAFIO, modèle barre latérale claire" width="900" height="1273" loading="lazy" decoding="async"><figcaption>Barre latérale claire</figcaption></figure></div>
-  </div>
-</section>
-<section class="section tight">
-  <div class="wrap split">
-    <div><h2>Sous le capot</h2><p class="prose">Une application Android native en Kotlin et Jetpack Compose, un moteur de documents partagé entre Android et le web, une application web progressive pour iPhone et ordinateur, et une compilation automatisée à chaque version.</p></div>
-    <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Java</li><li>JavaScript</li><li>PWA</li><li>Office Open XML</li><li>LaTeX</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>AdMob</li></ul>
-  </div>
-</section>
-<section class="section cta-sec"><div class="wrap">
-  <div class="cta-band dark">
-    <div><h2>Un projet en tête ?</h2><p class="lead">Parlez-nous de votre idée : vous recevez une première réponse rapidement, et un devis clair avant tout engagement.</p></div>
-    <div class="cta-actions">
-      <a class="btn primary" href="../../#contact">Parler de votre projet</a>
-      <a class="btn ghost" href="https://wa.me/237621659927" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="M9 8.6c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.8l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.3 0a9.3 9.3 0 0 1-4.9-4.9c-.4-.9-.3-1.7 0-2.3Z"/></svg>WhatsApp</a>
-    </div>
-  </div>
-</div></section>
+<section class="page-hero"><div class="orbital" aria-hidden="true"><div class="orb-core"></div><span class="spark a"></span><span class="spark b"></span><span class="orb-label mono">Ideas in motion / 01</span><span class="orb-label bottom mono">Built with intention</span></div><div class="wrap hero-inner"><nav aria-label="Fil d’Ariane"><ol class="crumbs mono"><li><a href="../../">Accueil</a></li><li>Réalisation</li><li aria-current="page">FAFIO</li></ol></nav><h1>FAFIO, l’atelier de documents dans la poche</h1><p class="hero-copy">Une application Android et web qui transforme quelques champs remplis en documents prêts à imprimer : CV, rapports, mémoires, lettres et exposés.</p><div class="hero-actions"><a class="btn" href="https://axolut.github.io/fafio-web/" target="_blank" rel="noopener"><span>Essayer FAFIO</span><span>↗</span></a><a class="btn secondary" href="../../contact/"><span>Un projet similaire ?</span><span>↗</span></a></div></div></section>
+<section class="about"><div class="wrap"><div class="big-stats reveal"><div><strong>18</strong><span>types de documents, du CV au mémoire</span></div><div><strong>4</strong><span>formats : PDF, Word, PowerPoint, image</span></div><div><strong>3</strong><span>langues, dont l’arabe de droite à gauche</span></div><div><strong>100 %</strong><span>conçu et développé par axOlut</span></div></div>
+<div class="text-grid"><div class="reveal"><div class="kicker mono">Le point de départ</div><div class="prose"><p>Au Cameroun, beaucoup d’étudiants paient un cybercafé pour mettre en forme un rapport de stage ou un mémoire, et perdent des heures sur des pages de garde, des sommaires ou des formules qui se décalent. Les outils existants sont pensés pour d’autres normes et d’autres usages.</p></div></div><div class="reveal"><div class="kicker mono">Notre réponse</div><div class="prose"><p>Une application où l’on remplit simplement des champs guidés. FAFIO s’occupe de tout le reste : page de garde aux normes camerounaises, titres numérotés, sommaire, équations, tableaux, graphiques, thèmes et polices. Le résultat s’exporte en PDF, en Word modifiable ou en PowerPoint.</p></div></div></div></div></section>
+<section class="services"><div class="wrap"><div class="section-head reveal"><div><div class="kicker mono">FAFIO</div><h2>Une interface pensée pour le téléphone</h2></div><p>Des écrans simples, des réglages à portée de pouce et un aperçu fidèle du document avant l’export.</p></div><div class="shots"><figure class="shot reveal"><div class="frame"><img src="../../assets/img/fafio-welcome.webp" alt="Accueil" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption class="mono">Accueil</figcaption></figure><figure class="shot reveal"><div class="frame"><img src="../../assets/img/fafio-categories.webp" alt="Choix du document" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption class="mono">Choix du document</figcaption></figure><figure class="shot reveal"><div class="frame"><img src="../../assets/img/fafio-form.webp" alt="Saisie guidée" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption class="mono">Saisie guidée</figcaption></figure><figure class="shot reveal"><div class="frame"><img src="../../assets/img/fafio-preview.webp" alt="Aperçu et export" width="780" height="1688" loading="lazy" decoding="async"></div><figcaption class="mono">Aperçu et export</figcaption></figure></div></div></section>
+<section class="about"><div class="wrap"><div class="section-head reveal"><div><div class="kicker mono">FAFIO</div><h2>Ce que nous avons construit</h2></div><p>FAFIO est une plateforme conçue pour transformer la création de documents en une expérience simple. Quelques informations, une structure soignée, un document prêt à être utilisé.</p></div><div class="process-list"><div class="step reveal"><div class="num mono">01 / 06</div><h3>Un moteur de documents maison</h3><div class="body"><p>Les fichiers Word, PowerPoint et PDF sont générés directement sur le téléphone, sans serveur, avec le même rendu sur Android et sur le web.</p></div></div><div class="step reveal"><div class="num mono">02 / 06</div><h3>Formules et graphiques</h3><div class="body"><p>Équations LaTeX rendues en vraies équations Word, graphiques générés à partir de données saisies.</p></div></div><div class="step reveal"><div class="num mono">03 / 06</div><h3>Thèmes, couleurs et taille du texte</h3><div class="body"><p>Des modèles illustrés, une palette de couleurs et un réglage de taille qui s’appliquent à tout le document.</p></div></div><div class="step reveal"><div class="num mono">04 / 06</div><h3>Quatre modèles de CV</h3><div class="body"><p>Bandeau, classique centré, barres latérales foncée et claire, avec photo facultative.</p></div></div><div class="step reveal"><div class="num mono">05 / 06</div><h3>Assistant de rédaction IA</h3><div class="body"><p>Une aide à l’écriture intégrée aux champs, avec des coûts d’utilisation maîtrisés.</p></div></div><div class="step reveal"><div class="num mono">06 / 06</div><h3>Installable partout</h3><div class="body"><p>Application Android native et version web installable sur iPhone, Android, Windows et Mac.</p></div></div></div></div></section>
+<section class="services"><div class="wrap"><div class="section-head reveal"><div><div class="kicker mono">CV</div><h2>Des documents qui donnent envie d’être lus</h2></div><p>Quatre modèles de CV générés par FAFIO, présentés ici avec un profil fictif.</p></div><div class="cv-grid"><figure class="reveal"><img src="../../assets/img/fafio-cv-band.webp" alt="CV Bandeau" width="900" height="1273" loading="lazy" decoding="async"><figcaption class="mono">Bandeau</figcaption></figure><figure class="reveal"><img src="../../assets/img/fafio-cv-center.webp" alt="CV Classique centré" width="900" height="1273" loading="lazy" decoding="async"><figcaption class="mono">Classique centré</figcaption></figure><figure class="reveal"><img src="../../assets/img/fafio-cv-dark.webp" alt="CV Barre latérale foncée" width="900" height="1273" loading="lazy" decoding="async"><figcaption class="mono">Barre latérale foncée</figcaption></figure><figure class="reveal"><img src="../../assets/img/fafio-cv-light.webp" alt="CV Barre latérale claire" width="900" height="1273" loading="lazy" decoding="async"><figcaption class="mono">Barre latérale claire</figcaption></figure></div></div></section>
+<section class="about"><div class="wrap text-grid"><div class="reveal"><div class="kicker mono">Stack</div><h2>Sous le capot</h2></div><div class="reveal"><div class="prose"><p>Une application Android native en Kotlin et Jetpack Compose, un moteur de documents partagé entre Android et le web, une application web progressive pour iPhone et ordinateur, et une compilation automatisée à chaque version.</p></div><ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Java</li><li>JavaScript</li><li>PWA</li><li>Office Open XML</li><li>LaTeX</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>AdMob</li></ul></div></div></section>
+<section class="contact band"><div class="wrap contact-grid"><div class="reveal"><div class="mono">Et maintenant ?</div><h2>Parlons<br>de votre prochain <em>projet.</em></h2><p class="contact-copy">Une idée encore floue ou un cahier des charges déjà prêt ? On peut commencer par une conversation.</p></div>
+<div class="band-actions reveal"><a class="btn ink" href="../../contact/"><span>Parlons de votre projet</span><span>↗</span></a><a class="btn line" href="mailto:contact@axolut.com"><span>Écrire un e-mail</span><span>↗</span></a></div></div></section>
 </main>
-<footer class="dark foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div><a class="logo" href="../../" aria-label="axOlut">ax<span class="o" aria-hidden="true"></span>lut</a><p>Studio de création numérique. Sites web, applications mobiles et logiciels sur mesure, conçus à Yaoundé pour des entreprises du monde entier.</p></div>
-      <div><h2>Navigation</h2><ul><li><a href="../../services/">Services</a></li><li><a href="../../realisations/fafio/">Réalisations</a></li><li><a href="../../a-propos/">À propos</a></li><li><a href="../../#contact">Contact</a></li></ul></div>
-      <div><h2>Services</h2><ul><li><a href="../../services/sites-web/">Sites web professionnels</a></li><li><a href="../../services/applications-mobiles/">Applications mobiles</a></li><li><a href="../../services/logiciels-sur-mesure/">Logiciels sur mesure</a></li><li><a href="../../services/automatisation/">Automatisation</a></li><li><a href="../../services/intelligence-artificielle/">Intelligence artificielle</a></li><li><a href="../../services/qr-codes/">QR codes intelligents</a></li></ul></div>
-      <div><h2>Contact</h2><ul>
-        <li><a href="https://wa.me/237621659927" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="tel:+237658809331">Appel</a></li>
-        <li><a href="mailto:infosaxolut@gmail.com">infosaxolut@gmail.com</a></li>
-        <li><a href="../../#contact">Yaoundé, Cameroun</a></li>
-      </ul></div>
-    </div>
-    <div class="foot-base"><span>© <span data-year>2026</span> axOlut. Tous droits réservés.</span><span>Conçu et développé par axOlut à Yaoundé.</span></div>
-  </div>
-</footer>
-<script src="../../assets/js/site.js?v=77386b19" defer></script><script src="../../assets/js/planet.js?v=05415cf0" defer></script>
+<footer><div class="wrap"><div class="footer-top"><a class="brand" href="../../">ax<span class="dot">O</span>lut<sup>®</sup></a><p class="footer-note">Des idées claires. Des produits utiles. Une technologie qui fait avancer.</p><a class="mono" href="#top">Retour en haut ↑</a></div><nav class="footer-nav" aria-label="Plan du site"><a href="../../services/">Expertises</a><a href="../../realisations/fafio/">Réalisation</a><a href="../../approche/">Approche</a><a href="../../a-propos/">Le studio</a><a href="../../contact/">Contact</a><a href="mailto:contact@axolut.com">contact@axolut.com</a></nav><div class="footer-bottom mono"><span>© 2026 axOlut. Tous droits réservés.</span><span>Conçu avec intention à Yaoundé, Cameroun.</span></div></div></footer>
+<script src="../../assets/js/site.js?v=40177f73" defer></script>
 </body>
 </html>

@@ -2,11 +2,11 @@
 from content_services import T
 
 CONTACT = {
-    "email": "infosaxolut@gmail.com",
-    "wa": "237621659927",
-    "wa_label": "+237 6 21 65 99 27",
-    "tel": "+237658809331",
-    "tel_label": "+237 6 58 80 93 31",
+    "email": "contact@axolut.com",
+    "wa": "",
+    "wa_label": "",
+    "tel": "",
+    "tel_label": "",
     "city": "Yaoundé",
     "country": "CM",
 }
