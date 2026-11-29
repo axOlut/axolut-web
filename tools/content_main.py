@@ -2,7 +2,7 @@
 from content_services import T
 
 CONTACT = {
-    "email": "infosaxolut@gmail.com",
+    "email": "contact@axolut.net",
     "wa": "237621659927",
     "wa_label": "+237 6 21 65 99 27",
     "tel": "+237658809331",
