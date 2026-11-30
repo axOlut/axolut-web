@@ -141,6 +141,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){{var r=document.documentElement,t;try{{t=localStorage.getItem('axolut-theme')}}catch(e){{}}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';r.dataset.theme=t;r.classList.add('js')}})()</script>
 <meta name="theme-color" content="#101722">
+<meta name="google-adsense-account" content="ca-pub-7124164223438835">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}/{cur}">
@@ -470,6 +471,8 @@ def main():
                    f'<xhtml:link rel="alternate" hreflang="fr" href="{SITE}/{fr}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}/{en}"/></url>' for fr, en in PAGES)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
+    # Vendeur autorisé des espaces publicitaires (Google AdSense) — vaut aussi pour fafio.axolut.net
+    write("ads.txt", "google.com, pub-7124164223438835, DIRECT, f08c47fec0942fa0\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     print("ok", SITE, len(PAGES) * 2, "pages")
 
