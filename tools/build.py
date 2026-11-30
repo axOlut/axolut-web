@@ -21,6 +21,7 @@ from content_services import DETAILS  # noqa: E402
 from content_pages import P  # noqa: E402
 from content_more import M  # noqa: E402
 from content_privacy import PRIVACY, UPDATED  # noqa: E402
+from content_terms import TERMS, TERMS_UPDATED  # noqa: E402
 
 EMAIL = CONTACT["email"]
 
@@ -78,6 +79,8 @@ def route(lang, key):
         return base + "contact/"
     if key == "privacy":
         return base + ("confidentialite/" if fr else "privacy/")
+    if key == "terms":
+        return base + ("conditions/" if fr else "terms/")
     raise KeyError(key)
 
 
@@ -134,6 +137,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
     foot_links = "".join(f'<a href="{href(cur, route(lang, k))}">{e(h[lbl])}</a>' for k, lbl in NAV)
     foot_links += ways(lang, only_links=True)
     foot_links += f'<a href="{href(cur, route(lang, "privacy"))}">{e(PRIVACY[lang]["crumb"])}</a>'
+    foot_links += f'<a href="{href(cur, route(lang, "terms"))}">{e(TERMS[lang]["crumb"])}</a>'
     return f"""<!DOCTYPE html>
 <html lang="{lang}" data-theme="dark">
 <head>
@@ -406,15 +410,22 @@ def about_page(lang):
 
 
 # ---------------------------------------------------------------- contact
-def privacy_page(lang):
-    pv = PRIVACY[lang]
-    cur = route(lang, "privacy")
-    nav, ld = crumbs(lang, cur, [(pv["crumb"], "privacy")])
+def legal_page(lang, key, data, updated):
+    cur = route(lang, key)
+    nav, ld = crumbs(lang, cur, [(data["crumb"], key)])
     secs = "".join(f'<div class="text-grid priv"><h2 class="priv-h">{e(t)}</h2><div class="prose">' + "".join(f"<p>{e(x)}</p>" for x in ps) + "</div></div>"
-                   for t, ps in pv["sections"])
-    body = page_hero(nav, raw(pv["h1"]), pv["lead"]) + f"""
-<section class="about"><div class="wrap"><p class="mono" style="color:var(--soft);margin:0 0 40px">{e(pv['updated'])} : {e(UPDATED[lang])}</p>{secs}</div></section>"""
-    return page(lang, "privacy", pv["title"], pv["desc"], body, (ld,))
+                   for t, ps in data["sections"])
+    body = page_hero(nav, raw(data["h1"]), data["lead"]) + f"""
+<section class="about"><div class="wrap"><p class="mono" style="color:var(--soft);margin:0 0 40px">{e(data['updated'])} : {e(updated[lang])}</p>{secs}</div></section>"""
+    return page(lang, key, data["title"], data["desc"], body, (ld,))
+
+
+def privacy_page(lang):
+    return legal_page(lang, "privacy", PRIVACY[lang], UPDATED)
+
+
+def terms_page(lang):
+    return legal_page(lang, "terms", TERMS[lang], TERMS_UPDATED)
 
 
 def contact_page(lang):
@@ -463,6 +474,7 @@ def main():
         write(route(lang, "about") + "index.html", about_page(lang))
         write(route(lang, "contact") + "index.html", contact_page(lang))
         write(route(lang, "privacy") + "index.html", privacy_page(lang))
+        write(route(lang, "terms") + "index.html", terms_page(lang))
     write("404.html", not_found())
     urls = "".join(f"<url><loc>{SITE}/{fr}</loc>"
                    f'<xhtml:link rel="alternate" hreflang="fr" href="{SITE}/{fr}"/>'
