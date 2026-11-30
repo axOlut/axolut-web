@@ -20,6 +20,7 @@ from content_main import CONTACT, FAFIO_WEB, ICON, SERVICES  # noqa: E402
 from content_services import DETAILS  # noqa: E402
 from content_pages import P  # noqa: E402
 from content_more import M  # noqa: E402
+from content_privacy import PRIVACY, UPDATED  # noqa: E402
 
 EMAIL = CONTACT["email"]
 
@@ -75,6 +76,8 @@ def route(lang, key):
         return base + ("a-propos/" if fr else "about/")
     if key == "contact":
         return base + "contact/"
+    if key == "privacy":
+        return base + ("confidentialite/" if fr else "privacy/")
     raise KeyError(key)
 
 
@@ -130,6 +133,7 @@ def page(lang, key, title, desc, body, lds=(), active=None):
     lang_aria = "English version" if lang == "fr" else "Version française"
     foot_links = "".join(f'<a href="{href(cur, route(lang, k))}">{e(h[lbl])}</a>' for k, lbl in NAV)
     foot_links += ways(lang, only_links=True)
+    foot_links += f'<a href="{href(cur, route(lang, "privacy"))}">{e(PRIVACY[lang]["crumb"])}</a>'
     return f"""<!DOCTYPE html>
 <html lang="{lang}" data-theme="dark">
 <head>
@@ -401,6 +405,17 @@ def about_page(lang):
 
 
 # ---------------------------------------------------------------- contact
+def privacy_page(lang):
+    pv = PRIVACY[lang]
+    cur = route(lang, "privacy")
+    nav, ld = crumbs(lang, cur, [(pv["crumb"], "privacy")])
+    secs = "".join(f'<div class="text-grid priv"><h2 class="priv-h">{e(t)}</h2><div class="prose">' + "".join(f"<p>{e(x)}</p>" for x in ps) + "</div></div>"
+                   for t, ps in pv["sections"])
+    body = page_hero(nav, raw(pv["h1"]), pv["lead"]) + f"""
+<section class="about"><div class="wrap"><p class="mono" style="color:var(--soft);margin:0 0 40px">{e(pv['updated'])} : {e(UPDATED[lang])}</p>{secs}</div></section>"""
+    return page(lang, "privacy", pv["title"], pv["desc"], body, (ld,))
+
+
 def contact_page(lang):
     m = M[lang]
     cur = route(lang, "contact")
@@ -446,6 +461,7 @@ def main():
         write(route(lang, "approach") + "index.html", approach_page(lang))
         write(route(lang, "about") + "index.html", about_page(lang))
         write(route(lang, "contact") + "index.html", contact_page(lang))
+        write(route(lang, "privacy") + "index.html", privacy_page(lang))
     write("404.html", not_found())
     urls = "".join(f"<url><loc>{SITE}/{fr}</loc>"
                    f'<xhtml:link rel="alternate" hreflang="fr" href="{SITE}/{fr}"/>'
