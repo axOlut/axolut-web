@@ -21,7 +21,7 @@ PRIVACY = {
                 "Le formulaire de contact ne nous envoie rien directement : il ouvre votre application de messagerie avec un message prérempli, que vous choisissez d'envoyer ou non. Les boutons WhatsApp et Appel ouvrent les applications correspondantes.",
             ]),
             ("Vos documents dans FAFIO", [
-                "Les documents que vous créez (CV, rapports, lettres…) et leurs brouillons sont enregistrés sur votre appareil. Nous ne les conservons pas sur nos serveurs, sauf si vous activez la sauvegarde en ligne (voir ci-dessous).",
+                "Les documents que vous créez (CV, rapports, lettres…) et leurs brouillons sont enregistrés sur votre appareil. Nous ne les conservons pas sur nos serveurs.",
                 "Quand vous utilisez l'assistant IA (remplissage automatique, rédaction à partir d'une idée, correction…), le texte et les fichiers que vous lui confiez sont envoyés à notre serveur pour être traités par un service d'intelligence artificielle (Cloudflare Workers AI, ou Google Gemini), puis la réponse vous est renvoyée. Nous ne gardons pas ce contenu après le traitement. Pour citer des sources, l'assistant peut interroger Wikipédia à partir du sujet de votre document.",
                 "N'envoyez pas à l'assistant d'informations que vous ne souhaitez pas partager avec ces services.",
             ]),
@@ -29,10 +29,9 @@ PRIVACY = {
                 "FAFIO fonctionne sans inscription. Votre appareil reçoit un identifiant aléatoire, qui sert aussi de code de sauvegarde. Sur notre serveur, il est associé à votre solde de crédits, à votre code de parrainage, aux parrainages reçus et à quelques compteurs d'usage (nombre d'utilisations de l'IA par jour, vidéos récompensées…).",
                 "Aucun nom, numéro de téléphone ni adresse e-mail n'est associé à ce portefeuille.",
             ]),
-            ("Sauvegarde en ligne (facultative)", [
-                "Si vous créez un accès de sauvegarde (un identifiant que vous choisissez et un code secret), vos documents, leurs brouillons et les images qu'ils contiennent sont copiés sur notre serveur (base de données Cloudflare D1) pour que vous les retrouviez sur un autre appareil, avec vos crédits.",
+            ("Identifiant de crédits (facultatif)", [
+                "Vous pouvez créer un identifiant que vous choisissez et un code secret, plus faciles à retenir que le code de sauvegarde, pour retrouver vos crédits sur un autre appareil. Ils sont associés à votre portefeuille de crédits uniquement : vos documents ne sont jamais envoyés ni conservés sur nos serveurs.",
                 "Votre code secret n'est jamais conservé en clair : seule une empreinte chiffrée est gardée. Après plusieurs essais incorrects, l'accès est bloqué temporairement. Ne communiquez ni votre identifiant ni votre code secret.",
-                "Vos documents sauvegardés ne sont ni lus, ni analysés, ni partagés par axOlut. Ils restent conservés tant que votre accès existe. Vous pouvez arrêter la sauvegarde sur un appareil à tout moment dans les Paramètres, et demander la suppression de vos documents en ligne en écrivant à contact@axolut.net.",
             ]),
             ("Paiements", [
                 "Les achats de crédits par Mobile Money (MTN MoMo, Orange Money) sont traités par notre prestataire de paiement Fapshi. C'est Fapshi qui recueille le numéro de paiement et l'adresse e-mail saisis sur sa page, selon sa propre politique de confidentialité.",
@@ -48,7 +47,7 @@ PRIVACY = {
                 "Les échanges entre l'application et nos serveurs sont chiffrés (HTTPS). Les clés de nos prestataires ne figurent jamais dans le code publié.",
             ]),
             ("Durée de conservation", [
-                "Un portefeuille de crédits est conservé tant qu'il est utilisé ; les documents sauvegardés en ligne, tant que l'accès de sauvegarde existe. Les références de paiement sont conservées 30 jours, sauf obligation légale contraire.",
+                "Un portefeuille de crédits (et l'identifiant qui y est associé) est conservé tant qu'il est utilisé. Les références de paiement sont conservées 30 jours, sauf obligation légale contraire.",
             ]),
             ("Vos droits", [
                 "Vous pouvez demander l'accès à vos données, leur correction ou leur suppression, par exemple la suppression de votre portefeuille de crédits, en écrivant à contact@axolut.net avec votre code de sauvegarde.",
@@ -80,7 +79,7 @@ PRIVACY = {
                 "The contact form does not send us anything directly: it opens your email app with a pre-filled message that you choose to send or not. The WhatsApp and Call buttons open the corresponding apps.",
             ]),
             ("Your documents in FAFIO", [
-                "The documents you create (CVs, reports, letters…) and their drafts are stored on your device. We do not keep them on our servers, unless you turn on online backup (see below).",
+                "The documents you create (CVs, reports, letters…) and their drafts are stored on your device. We do not keep them on our servers.",
                 "When you use the AI assistant (auto-fill, writing from an idea, proofreading…), the text and files you give it are sent to our server to be processed by an artificial intelligence service (Cloudflare Workers AI, or Google Gemini), and the answer is sent back to you. We do not keep this content after processing. To cite sources, the assistant may query Wikipedia using your document's topic.",
                 "Do not send the assistant information you do not want to share with these services.",
             ]),
@@ -88,10 +87,9 @@ PRIVACY = {
                 "FAFIO works without sign-up. Your device receives a random identifier, which also serves as your backup code. On our server it is linked to your credit balance, your referral code, referrals received and a few usage counters (daily AI uses, rewarded videos…).",
                 "No name, phone number or email address is linked to this wallet.",
             ]),
-            ("Online backup (optional)", [
-                "If you create a backup access (a username you choose and a secret code), your documents, their drafts and the images they contain are copied to our server (Cloudflare D1 database) so you can find them on another device, along with your credits.",
+            ("Credits username (optional)", [
+                "You can create a username of your choice and a secret code, easier to remember than the backup code, to recover your credits on another device. They are linked to your credit wallet only: your documents are never sent to or kept on our servers.",
                 "Your secret code is never stored in plain text: only an encrypted fingerprint is kept. After several wrong attempts, access is temporarily blocked. Never share your username or secret code.",
-                "Your backed-up documents are not read, analysed or shared by axOlut. They are kept as long as your access exists. You can stop the backup on a device at any time in Settings, and ask for your online documents to be deleted by writing to contact@axolut.net.",
             ]),
             ("Payments", [
                 "Credit purchases by Mobile Money (MTN MoMo, Orange Money) are processed by our payment provider Fapshi. Fapshi collects the payment number and email entered on its page, under its own privacy policy.",
@@ -107,7 +105,7 @@ PRIVACY = {
                 "Traffic between the app and our servers is encrypted (HTTPS). Our providers' keys never appear in published code.",
             ]),
             ("Retention", [
-                "A credit wallet is kept as long as it is used; documents backed up online, as long as the backup access exists. Payment references are kept for 30 days unless the law requires otherwise.",
+                "A credit wallet (and any username linked to it) is kept as long as it is used. Payment references are kept for 30 days unless the law requires otherwise.",
             ]),
             ("Your rights", [
                 "You can request access to, correction or deletion of your data, for example deletion of your credit wallet, by writing to contact@axolut.net with your backup code.",

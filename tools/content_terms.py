@@ -28,7 +28,7 @@ TERMS = {
             ("Code de sauvegarde", [
                 "Votre portefeuille de crédits est lié à un code de sauvegarde affiché dans les Paramètres. Il permet de retrouver vos crédits sur un autre appareil. Gardez-le pour vous : toute personne qui le connaît peut utiliser vos crédits.",
                 "Sans ce code, nous ne pouvons pas retrouver un portefeuille perdu (changement de téléphone, données effacées).",
-                "Vous pouvez aussi créer un accès de sauvegarde en ligne (identifiant et code secret) qui retrouve vos crédits et vos documents sur n'importe quel appareil. Vous êtes responsable de la confidentialité de cet accès ; si vous l'oubliez, nous ne pouvons pas le récupérer à votre place.",
+                "Vous pouvez aussi créer un identifiant et un code secret de votre choix qui retrouvent vos crédits sur n'importe quel appareil. Vos documents, eux, restent sur l'appareil où ils ont été créés. Vous êtes responsable de la confidentialité de cet accès ; si vous l'oubliez, nous ne pouvons pas le récupérer à votre place.",
             ]),
             ("Parrainage", [
                 "Votre code de parrainage peut être partagé librement. Le filleul reçoit des crédits en saisissant le code avant son premier document ; le parrain en reçoit au premier achat de son filleul, dans la limite indiquée dans l'application.",
@@ -87,7 +87,7 @@ TERMS = {
             ("Backup code", [
                 "Your credit wallet is linked to a backup code shown in Settings. It lets you recover your credits on another device. Keep it private: anyone who knows it can use your credits.",
                 "Without this code we cannot recover a lost wallet (new phone, erased data).",
-                "You can also create an online backup access (username and secret code) that recovers your credits and documents on any device. You are responsible for keeping this access confidential; if you forget it, we cannot recover it for you.",
+                "You can also create a username and secret code of your choice that recover your credits on any device. Your documents stay on the device where they were created. You are responsible for keeping this access confidential; if you forget it, we cannot recover it for you.",
             ]),
             ("Referrals", [
                 "Your referral code can be shared freely. The referred user receives credits by entering the code before their first document; the referrer receives credits on the referred user's first purchase, within the limit shown in the app.",
