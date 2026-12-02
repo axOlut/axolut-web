@@ -22,6 +22,7 @@ TERMS = {
             ]),
             ("Achats et remboursements", [
                 "Les achats de crédits sur le web se font par Mobile Money via notre prestataire Fapshi ; dans l'application Android, par le système de paiement de Google Play. Les prix sont indiqués en francs CFA avant le paiement.",
+                "Le Pack Mémoire (2 000 F CFA) s'applique à un seul mémoire, choisi au moment de l'activation : il comprend l'assistant IA, la rédaction au nombre de pages demandé, les téléchargements PDF et Word de ce mémoire et le kit soutenance. Il n'est ni remboursable ni transférable à un autre mémoire une fois activé.",
                 "Les crédits sont ajoutés dès la confirmation du paiement. Les crédits achetés ne sont pas remboursables, sauf en cas d'erreur technique de notre part (paiement débité sans crédits ajoutés, double débit) : écrivez-nous alors à contact@axolut.net avec la référence du paiement, nous corrigerons ou rembourserons.",
                 "Les achats faits sur Google Play suivent aussi les règles de remboursement de Google Play.",
             ]),
@@ -81,6 +82,7 @@ TERMS = {
             ]),
             ("Purchases and refunds", [
                 "Credit purchases on the web are made by Mobile Money through our provider Fapshi; in the Android app, through Google Play's billing system. Prices are shown in CFA francs before payment.",
+                "The Thesis Pack (2,000 CFA francs) applies to a single thesis, chosen when it is activated: it includes the AI assistant, writing to the requested page count, PDF and Word downloads of that thesis and the defence kit. Once activated, it is neither refundable nor transferable to another thesis.",
                 "Credits are added as soon as the payment is confirmed. Purchased credits are non-refundable, except in case of a technical error on our side (payment taken without credits added, double charge): write to contact@axolut.net with the payment reference and we will fix or refund it.",
                 "Purchases made on Google Play are also subject to Google Play's refund rules.",
             ]),
