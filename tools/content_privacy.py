@@ -33,6 +33,9 @@ PRIVACY = {
                 "Vous pouvez créer un identifiant que vous choisissez et un code secret, plus faciles à retenir que le code de sauvegarde, pour retrouver vos crédits sur un autre appareil. Ils sont associés à votre portefeuille de crédits uniquement : vos documents ne sont jamais envoyés ni conservés sur nos serveurs.",
                 "Votre code secret n'est jamais conservé en clair : seule une empreinte chiffrée est gardée. Après plusieurs essais incorrects, l'accès est bloqué temporairement. Ne communiquez ni votre identifiant ni votre code secret.",
             ]),
+            ("Statistiques d'utilisation", [
+                "Pour améliorer FAFIO, nous comptons de façon globale l'usage du service, jour par jour : nombre d'appareils actifs (web ou application), documents téléchargés, aides de l'assistant utilisées, achats. Ce ne sont que des totaux : aucun contenu de document, aucun nom, aucun numéro de téléphone ni aucune donnée qui permette de vous identifier n'y figure.",
+            ]),
             ("Paiements", [
                 "Les achats de crédits par Mobile Money (MTN MoMo, Orange Money) sont traités par notre prestataire de paiement Fapshi. C'est Fapshi qui recueille le numéro de paiement et l'adresse e-mail saisis sur sa page, selon sa propre politique de confidentialité.",
                 "Nous ne recevons ni votre numéro Mobile Money ni vos informations bancaires : nous conservons seulement la référence de la transaction, le pack acheté et son statut, afin d'ajouter les crédits.",
@@ -90,6 +93,9 @@ PRIVACY = {
             ("Credits username (optional)", [
                 "You can create a username of your choice and a secret code, easier to remember than the backup code, to recover your credits on another device. They are linked to your credit wallet only: your documents are never sent to or kept on our servers.",
                 "Your secret code is never stored in plain text: only an encrypted fingerprint is kept. After several wrong attempts, access is temporarily blocked. Never share your username or secret code.",
+            ]),
+            ("Usage statistics", [
+                "To improve FAFIO, we count overall use of the service day by day: number of active devices (web or app), documents downloaded, assistant help used, purchases. These are totals only: no document content, no name, no phone number and nothing that could identify you is included.",
             ]),
             ("Payments", [
                 "Credit purchases by Mobile Money (MTN MoMo, Orange Money) are processed by our payment provider Fapshi. Fapshi collects the payment number and email entered on its page, under its own privacy policy.",
